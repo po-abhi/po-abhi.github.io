@@ -8,110 +8,310 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header>
+<header class="hero">
   <h1>Abhinav Kumar</h1>
   <p class="role">Senior Product Owner — People &amp; Squad Leader, ANZ Bank, Melbourne</p>
-  <p>Senior product leader with 10+ years setting product direction across
+  <p class="summary">Senior product leader with 10+ years setting product direction across
      banking in Australia, Canada and the UK — owning strategy, roadmaps and
-     business outcomes, and leading the squads and analysts who deliver them.</p>
+     business outcomes, and leading the squads and analysts who deliver them.
+     A seasoned journey expert in designing business, product-focused solutions:
+     from vision and portfolio prioritisation through to delivery, adoption and
+     continuous improvement.</p>
   <p class="contact">
     <a href="mailto:haha.abhi@gmail.com">haha.abhi@gmail.com</a> ·
-    <a href="https://github.com/po-abhi">GitHub</a>
+    <a href="https://github.com/po-abhi">GitHub</a> · Melbourne, Australia
   </p>
+  <ul class="metrics" aria-label="Selected outcomes">
+    <li><strong>60%</strong><span>less operations effort — LGD insights platform</span></li>
+    <li><strong>50%</strong><span>less human error — loan restructure strategy</span></li>
+    <li><strong>90%</strong><span>better risk-profile data quality</span></li>
+    <li><strong>4 months</strong><span>pulled in from delivery timelines</span></li>
+  </ul>
+  <div class="controls no-print">
+    <button type="button" id="expand-all">Expand all</button>
+    <button type="button" id="collapse-all">Collapse all</button>
+    <button type="button" id="print-page">Print / save as PDF</button>
+  </div>
+  <p class="hint no-print">One page, two pages of story — click any heading below to expand it.</p>
 </header>
 
-<section>
-  <h2>What I do</h2>
-  <ul>
-    <li><strong>Product strategy &amp; vision</strong> — set the vision, strategy
-      and roadmap for lending and data products; prioritise the portfolio
-      against business outcomes, regulatory commitments and customer value,
-      and make the trade-off calls when they compete.</li>
-    <li><strong>People leadership</strong> — lead squads end to end: hiring and
-      onboarding, coaching and mentoring analysts and product team members,
-      performance and growth conversations, and building a squad culture
-      where people do their best work.</li>
-    <li><strong>Executive &amp; stakeholder alignment</strong> — align inter- and
-      intra-team leadership through insight dashboarding, solution demos,
-      governance forums and steering committees; partner with business,
-      operations, risk and technology executives on direction and investment.</li>
-    <li><strong>Delivery leadership</strong> — own the backlog of epics and
-      outcomes, sequencing and definition of done; remove impediments across
-      teams and vendors so squads can ship, and hold release planning,
-      budgeting and vendor statements of work to account.</li>
-    <li><strong>Continuous improvement (Kaizen)</strong> — run improvement loops
-      across teams, classifying feedback into functional, technical and
-      operational themes and turning them into funded change.</li>
-  </ul>
+<main>
+<section aria-labelledby="what-i-do">
+  <h2 id="what-i-do">What I do</h2>
+
+  <details class="card">
+    <summary>Product strategy &amp; vision</summary>
+    <div class="card-body">
+      <p>Define the vision, strategy and squad culture for lending and data
+         products, then prioritise the portfolio against business outcomes,
+         regulatory commitments and customer value — making the trade-off
+         calls when they compete.</p>
+      <ul>
+        <li>Run alignment sessions between inter- and intra-teams, informed by
+            empathy research, process models, feature fitment, data-flow
+            diagrams, data discovery and analysis, proof of concepts and
+            rapid prototyping.</li>
+        <li>Draft design specifications, traceability matrices, RACI, release
+            plans — including project planning and budgeting.</li>
+        <li>Partner with executives and business leaders on direction and
+            investment, and with industry analysts (Gartner, NelsonHall,
+            Forrester, Ovum) on thought leadership and industry-bred
+            innovation.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary>People leadership &amp; squad culture</summary>
+    <div class="card-body">
+      <p>Lead squads end to end — because products are built by people, and
+         people do their best work in squads with a clear mission, honest
+         feedback and room to grow.</p>
+      <ul>
+        <li>Hiring and onboarding analysts and product team members; setting
+            expectations early and supporting people to meet them.</li>
+        <li>Coaching and mentoring — regular growth and performance
+            conversations, stretch opportunities, and backing people in the
+            room when it matters.</li>
+        <li>Building squad culture: shared ownership of outcomes, blameless
+            problem-solving, and celebrating wins as a team.</li>
+        <li>Establishing a centre-of-excellence mindset in federated agile
+            squads — the federated, autonomous way of working associated with
+            ING- and Up-style banks — and coaching other teams into it.</li>
+      </ul>
+      <h3>Leadership philosophy</h3>
+      <p>Set a clear direction, hire and grow good people, then remove
+         impediments and let the squad own the how. Strategy without
+         delivery is a slide deck; delivery without strategy is busywork.
+         My job is to hold both — and to keep the customer, the regulator
+         and the business outcome in the same conversation.</p>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary>Key responsibilities in detail</summary>
+    <div class="card-body">
+      <h3>Product management</h3>
+      <p>Define vision, strategy and squad culture. Run alignment sessions
+         between inter/intra teams informed by empathy research, process
+         models, feature fitment, data-flow diagrams, data discovery &amp;
+         analysis, proof of concepts and rapid prototyping. Draft design
+         specs, trace matrix, RACI and release plan (project planning and
+         budgeting).</p>
+      <h3>Elicitation &amp; backlog leadership</h3>
+      <p>Groom the requirement backlog of features, epics and stories —
+         reviewing acceptance criteria (Gherkin or Connextra), dependencies,
+         estimates, criticality, sequencing, validation framework, metadata,
+         data-pipeline requisites and definition of done.</p>
+      <h3>Stakeholder communications</h3>
+      <p>Manage communications via insight dashboarding, solution demos,
+         elevator pitches and workshops for governance forums, steering
+         committees and focus groups. Liaise with managed service providers
+         and tool vendors, continually reviewing their statements of work,
+         licence agreements and tool feature backlogs.</p>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary>Ways of working — Kaizen &amp; continuous improvement</summary>
+    <div class="card-body">
+      <p>Iterate “Kaizen” — continuous improvement in delivery — by uncovering
+         pain points and identifying risk mitigation. Classify feedback into
+         functional, technical and operational buckets to find common themes
+         and patterns, and map them to subject-matter experts and operations
+         to build a living “feedback log”.</p>
+      <ul>
+        <li>Improvement loops across teams, turning themes into funded change
+            rather than meeting notes.</li>
+        <li>Human-centred design as a default: empathy research before
+            solutions, prototypes before commitments.</li>
+        <li>Pragmatic delivery choices — for example replacing API-based
+            platforms with database-based products where that gives a quicker
+            data loop and faster feedback.</li>
+      </ul>
+    </div>
+  </details>
 </section>
 
-<section>
-  <h2>Experience</h2>
-  <h3>Senior Product Owner — ANZ Bank, Melbourne (2016–present)</h3>
-  <p>Product and people leadership across commercial lending, credit risk and
-     data platforms — setting strategy, leading squads and owning outcomes
-     with business and risk executives.</p>
-  <ul>
-    <li><strong>Insights on loss given default (commercial loans)</strong> — set
-      the data-product strategy and led the squad that warehoused proliferated
-      data to the cloud for LGD visualisation, cutting operations effort by
-      60% and giving leadership a single view of portfolio risk.</li>
-    <li><strong>Loan Strategy Generator</strong> — owned the vision and roadmap
-      for “Strategy Assist”, the platform generating loan restructure plans
-      from repayment history, loan terms, market variables and capital
-      provisions; aligned credit, capital and operations stakeholders to
-      productionise it, halving human error in restructure decisions.</li>
-    <li><strong>High Risk Customer Management</strong> — led the migration
-      programme to a modern app platform, directing the aggregation-engine and
-      human-centred-design work that lifted risk-profile data quality by 90%
-      and met regulatory expectations for high-risk customer oversight.</li>
-    <li><strong>Commercial loan origination</strong> — directed the
-      customisation of a COTS origination product and its integration to
-      risk-grade models, prioritising the analyst journey so credit analysts
-      spend 50% less effort on risk grading and financial spreading.</li>
-    <li><strong>Bank-wide loan visibility</strong> — championed the hybrid
-      cloud data-warehouse + on-prem strategy giving 360° visibility of loans
-      across the bank within regulatory policy, and the reusable
-      customer-movement capability with oversight features; portfolio
-      prioritisation and a database-based delivery approach pulled timelines
-      in by 4 months.</li>
-  </ul>
+<section aria-labelledby="experience">
+  <h2 id="experience">Experience</h2>
 
-  <h3>Senior Consultant — Wipro Digital, multiple geographies (2013–2016)</h3>
-  <ul>
-    <li><strong>TD Bank, Toronto</strong> — led product direction for
-      cross-platform credit-card app compatibility and established the
-      Accessibility Assurance Framework adopted for inclusive UX.</li>
-    <li><strong>Lloyds Banking Group, London</strong> — shaped the
-      API-as-a-service strategy for digital apps and the behaviour-driven
-      use-case library for journey translation; built a federated-agile
-      centre-of-excellence mindset across squads, coaching teams in
-      ING/Up-style ways of working.</li>
-  </ul>
+  <h3 class="employer">Senior Product Owner — ANZ Bank, Melbourne <span>(2016–present)</span></h3>
+  <p class="employer-note">Product and people leadership across commercial
+     lending, credit risk and data platforms — setting strategy, leading
+     squads and owning outcomes with business and risk executives.</p>
+
+  <details class="card">
+    <summary>Insights on loss given default (commercial loans) <span class="tag">−60% operations effort</span></summary>
+    <div class="card-body">
+      <p>Set the data-product strategy and led the squad that launched data
+         products warehousing proliferated data onto the cloud to visualise
+         loss-given-default (LGD) metrics and insights.</p>
+      <ul>
+        <li><strong>Strategic contribution:</strong> framed LGD visibility as a
+            portfolio-risk product, not a reporting request; aligned
+            operations, credit and data stakeholders on a single view of
+            risk.</li>
+        <li><strong>Outcome:</strong> operations effort reduced by 60%, with
+            leadership able to see LGD metrics and insights in one place.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary>Loan Strategy Generator — “Strategy Assist” <span class="tag">−50% human error</span></summary>
+    <div class="card-body">
+      <p>Owned the vision and roadmap for “Strategy Assist”, the platform that
+         generates loan restructure plans by scanning repayment history, loan
+         terms, market variables and capital provisions.</p>
+      <ul>
+        <li><strong>Strategic contribution:</strong> aligned credit, capital
+            and operations stakeholders to productionise the platform, with
+            standardised results replacing ad-hoc judgement calls.</li>
+        <li><strong>Outcome:</strong> human error reduced by 50% in restructure
+            decisions.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary>High Risk Customer Management <span class="tag">+90% data quality</span></summary>
+    <div class="card-body">
+      <p>Led the migration programme to a modern (MERN-stack) app, directing
+         the automated aggregation-engine and human-centred-design work for
+         operational workflow management.</p>
+      <ul>
+        <li><strong>Strategic contribution:</strong> created a reusable
+            customer-movement app with oversight features while meeting all
+            milestones for a regulatory project to report on high-risk
+            customers.</li>
+        <li><strong>Outcome:</strong> 90% improvement in the data quality of
+            customers' risk profiles.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary>Commercial loan origination system <span class="tag">−50% analyst effort</span></summary>
+    <div class="card-body">
+      <p>Directed the customisation of a COTS origination product and its
+         integration to risk-grade models, prioritising the analyst journey
+         through design-thinking-led UX.</p>
+      <ul>
+        <li><strong>Strategic contribution:</strong> positioned the analyst
+            experience — not just the system — as the product, sequencing
+            risk grading and financial spreading improvements by analyst
+            pain.</li>
+        <li><strong>Outcome:</strong> effort of credit analysts reduced by 50%.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary>Bank-wide loan visibility — hybrid cloud data platform <span class="tag">−4 months timeline</span></summary>
+    <div class="card-body">
+      <p>Championed the unique hybrid solution integrating a GCP data
+         warehouse with an on-premises UI, giving 360° visibility of loans
+         across the entire bank while meeting regulatory policies.</p>
+      <ul>
+        <li><strong>Strategic contribution:</strong> portfolio prioritisation
+            and a database-based delivery approach — replacing API-based
+            platforms to get a quicker data loop and feedback — across
+            regulatory milestones.</li>
+        <li><strong>Outcome:</strong> project timelines slashed by 4 months.</li>
+      </ul>
+    </div>
+  </details>
+
+  <h3 class="employer">Senior Consultant — Wipro Digital, multiple geographies <span>(2013–2016)</span></h3>
+  <p class="employer-note">Product and integration leadership for banking
+     clients in Toronto and London.</p>
+
+  <details class="card">
+    <summary>TD Bank, Toronto — credit-card app &amp; accessibility</summary>
+    <div class="card-body">
+      <p>Led product direction for cross-platform compatibility of the
+         credit-card app for digital channels.</p>
+      <ul>
+        <li>Rolled out an Accessibility Assurance Framework to have an
+            inclusive, compatible user experience.</li>
+        <li>Delivered a multi-platform compatible app with a seamless digital
+            customer journey across web and native devices.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary>Lloyds Banking Group, London — API as a service</summary>
+    <div class="card-body">
+      <p>Shaped the API-as-a-service strategy for customer-service (CS) apps
+         and digital apps, as integration specialist.</p>
+      <ul>
+        <li>Produced a behaviour-driven use-case library (BDD) for translating
+            user journeys to user stories for dev, test, ship, MVP and BAU
+            cycles — with a courseware and three-level exam.</li>
+        <li>Delivered microservices-oriented platforms exposing features to a
+            customer-support app used by bankers.</li>
+        <li>Established a skillset and centre-of-excellence mentality in
+            federated agile squads, coaching teams in ING/Up-style ways of
+            working.</li>
+      </ul>
+    </div>
+  </details>
 </section>
 
-<section>
-  <h2>Skills</h2>
-  <ul class="skills">
-    <li>Leadership: product strategy, roadmapping, portfolio prioritisation, people management, coaching &amp; mentoring</li>
-    <li>Agility: JIRA, Confluence, X-Ray, Zephyr</li>
-    <li>Analysis: BigQuery, SQL, PostgreSQL, Elastic, Postman</li>
-    <li>Mock-ups &amp; process: Axure, Figma, Draw.io, Signavio, Visio</li>
-    <li>Visuals &amp; testing: Tableau, TOSCA, Selenium</li>
-    <li>Microsoft Office: Word, Excel, PowerPoint, SharePoint</li>
-  </ul>
+<section aria-labelledby="skills">
+  <h2 id="skills">Skills &amp; tools</h2>
+
+  <details class="card">
+    <summary>Leadership &amp; product craft</summary>
+    <div class="card-body">
+      <ul>
+        <li>Product strategy, vision and roadmapping; portfolio prioritisation</li>
+        <li>People management, coaching &amp; mentoring, squad culture</li>
+        <li>Executive stakeholder management, governance forums, steering committees</li>
+        <li>Empathy research, human-centred design, rapid prototyping</li>
+        <li>Vendor and managed-service management — SoWs, licences, tool backlogs</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary>Tools of the trade</summary>
+    <div class="card-body">
+      <ul class="skills">
+        <li><strong>Agility:</strong> JIRA, Confluence, X-Ray, Zephyr</li>
+        <li><strong>Analysis:</strong> BigQuery, SQL, PostgreSQL, Elastic, Postman</li>
+        <li><strong>Mock-ups &amp; process:</strong> Axure, Figma, Draw.io, Signavio, Visio</li>
+        <li><strong>Visuals &amp; testing:</strong> Tableau, TOSCA, Selenium</li>
+        <li><strong>Microsoft Office:</strong> Word, Excel, PowerPoint, SharePoint</li>
+      </ul>
+    </div>
+  </details>
 </section>
 
-<section>
-  <h2>Education</h2>
-  <ul>
-    <li>Postgraduate in IT &amp; Management — XIME (2011–2013)</li>
-    <li>Graduation in Foreign Trade — MITSOM (2008–2011)</li>
-    <li>Analytics certifications — Swinburne (2019)</li>
-  </ul>
+<section aria-labelledby="education">
+  <h2 id="education">Education &amp; certifications</h2>
+  <details class="card">
+    <summary>Education</summary>
+    <div class="card-body">
+      <ul>
+        <li>Postgraduate in IT &amp; Management — XIME (2011–2013)</li>
+        <li>Graduation in Foreign Trade — MITSOM (2008–2011)</li>
+        <li>Analytics certifications — Swinburne (2019)</li>
+      </ul>
+    </div>
+  </details>
 </section>
+</main>
 
-<footer><small>Built as a static GitHub Pages site. Some project detail is
-confined by NDA — happy to discuss in person.</small></footer>
+<footer>
+  <p><small>Built as a static, interactive GitHub Pages site. Some project
+  detail is confined by NDA — I would gladly detail more about these projects,
+  or projects not mentioned here, within those confines.</small></p>
+  <p class="contact"><a href="mailto:haha.abhi@gmail.com">haha.abhi@gmail.com</a> ·
+     <a href="https://github.com/po-abhi">github.com/po-abhi</a></p>
+</footer>
+<script src="assets/app.js" defer></script>
 </body>
 </html>
