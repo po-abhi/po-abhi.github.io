@@ -1,11 +1,11 @@
-// One expand/collapse-all toggle icon button + print with everything expanded.
+// One expand/collapse-all toggle icon button. The PDF icon is a plain
+// download link to assets/Abhinav_Kumar_Resume.pdf (see index.html).
 (function () {
   var cards = Array.prototype.slice.call(document.querySelectorAll("details.card"));
   function setAll(open) { cards.forEach(function (d) { d.open = open; }); }
   function allOpen() { return cards.length > 0 && cards.every(function (d) { return d.open; }); }
 
   var toggle = document.getElementById("toggle-all");
-  var printBtn = document.getElementById("print-page");
 
   function syncToggle() {
     if (!toggle) return;
@@ -24,9 +24,7 @@
     cards.forEach(function (d) { d.addEventListener("toggle", syncToggle); });
     syncToggle();
   }
-  if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
-
-  // Expand everything before printing and restore afterwards.
+  // Expand everything before browser printing and restore afterwards.
   var wasOpen = [];
   window.addEventListener("beforeprint", function () {
     wasOpen = cards.map(function (d) { return d.open; });
