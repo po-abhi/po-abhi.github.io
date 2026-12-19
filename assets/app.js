@@ -1,17 +1,32 @@
-// Expand/collapse all accordions + print with everything expanded.
+// One expand/collapse-all toggle icon button + print with everything expanded.
 (function () {
   var cards = Array.prototype.slice.call(document.querySelectorAll("details.card"));
   function setAll(open) { cards.forEach(function (d) { d.open = open; }); }
+  function allOpen() { return cards.length > 0 && cards.every(function (d) { return d.open; }); }
 
-  var expand = document.getElementById("expand-all");
-  var collapse = document.getElementById("collapse-all");
+  var toggle = document.getElementById("toggle-all");
   var printBtn = document.getElementById("print-page");
-  if (expand) expand.addEventListener("click", function () { setAll(true); });
-  if (collapse) collapse.addEventListener("click", function () { setAll(false); });
+
+  function syncToggle() {
+    if (!toggle) return;
+    var expanded = allOpen();
+    toggle.setAttribute("aria-pressed", expanded ? "true" : "false");
+    toggle.setAttribute("aria-label", expanded ? "Collapse all sections" : "Expand all sections");
+    toggle.title = expanded ? "Collapse all" : "Expand all";
+    var expandIcon = toggle.querySelector(".icon-expand");
+    var collapseIcon = toggle.querySelector(".icon-collapse");
+    if (expandIcon) expandIcon.hidden = expanded;
+    if (collapseIcon) collapseIcon.hidden = !expanded;
+  }
+
+  if (toggle) {
+    toggle.addEventListener("click", function () { setAll(!allOpen()); syncToggle(); });
+    cards.forEach(function (d) { d.addEventListener("toggle", syncToggle); });
+    syncToggle();
+  }
   if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
 
-  // Open a card if the URL hash points at it, e.g. #lgd — summaries carry ids via data.
-  // Also expand everything before printing and restore afterwards.
+  // Expand everything before printing and restore afterwards.
   var wasOpen = [];
   window.addEventListener("beforeprint", function () {
     wasOpen = cards.map(function (d) { return d.open; });
@@ -19,6 +34,7 @@
   });
   window.addEventListener("afterprint", function () {
     cards.forEach(function (d, i) { d.open = wasOpen[i]; });
+    syncToggle();
   });
 })();
 

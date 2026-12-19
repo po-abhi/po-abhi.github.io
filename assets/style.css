@@ -72,23 +72,35 @@ footer{margin-top:4rem;padding:1.4rem 1.6rem;border-radius:24px;background:var(-
 .metrics li:nth-child(even) strong{color:var(--up)}
 .metrics span{font-size:.85rem;color:var(--muted)}
 
-/* 3D neumorphic buttons */
-.controls{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.4rem}
-.controls button{
-  font:inherit;font-weight:700;cursor:pointer;padding:.65rem 1.25rem;border:none;
-  border-radius:999px;background:var(--surface);color:var(--anz-deep);
+/* Top-right icon buttons — 3D neumorphic */
+.top-controls{
+  position:absolute;top:1.35rem;right:1.35rem;z-index:2;
+  display:flex;gap:.7rem;
+}
+.icon-btn{
+  display:grid;place-items:center;width:2.9rem;height:2.9rem;padding:0;
+  font:inherit;cursor:pointer;border:none;border-radius:50%;
+  background:var(--surface);color:var(--anz-deep);
   box-shadow:var(--raise-sm);transition:box-shadow .15s ease,transform .15s ease;
 }
-.controls button:hover{transform:translateY(-1px)}
-.controls button:active,.controls button:focus-visible{box-shadow:var(--inset);transform:translateY(1px);outline:none}
-.controls button:focus-visible{outline:2px solid var(--up);outline-offset:3px}
+.icon-btn:hover{transform:translateY(-1px)}
+.icon-btn:active{box-shadow:var(--inset);transform:translateY(1px)}
+.icon-btn[aria-pressed="true"]{box-shadow:var(--inset);color:var(--up)}
+.icon-btn:focus-visible{outline:2px solid var(--up);outline-offset:3px}
+.icon-btn svg{display:block}
+.icon-btn svg[hidden]{display:none}
+/* keep hero heading clear of the top-right buttons */
+.hero h1,.hero .role{padding-right:7.5rem}
 
 /* Accordion cards */
 details.card{background:var(--surface);border-radius:22px;box-shadow:var(--raise-sm);margin:1rem 0;overflow:hidden}
 details.card[open]{box-shadow:var(--inset)}
 details.card>summary{
   cursor:pointer;font-weight:700;padding:1.05rem 1.25rem;list-style:none;
-  display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;color:var(--anz-deep);
+  display:flex;align-items:center;gap:.65rem;flex-wrap:nowrap;color:var(--anz-deep);
+}
+.summary-title{
+  flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 details.card>summary::-webkit-details-marker{display:none}
 details.card>summary::before{
@@ -100,7 +112,7 @@ details.card[open]>summary::before{transform:rotate(90deg);box-shadow:var(--inse
 details.card>summary:focus-visible{outline:2px solid var(--up);outline-offset:-3px;border-radius:22px}
 .card-body{padding:.2rem 1.5rem 1.3rem 3.4rem}
 .card-body>:first-child{margin-top:0}
-.tag{background:var(--tag-bg);color:var(--tag-fg);font-size:.78rem;font-weight:700;
+.tag{flex:none;white-space:nowrap;background:var(--tag-bg);color:var(--tag-fg);font-size:.78rem;font-weight:700;
   padding:.2rem .65rem;border-radius:999px;box-shadow:2px 2px 5px var(--shadow-dark),-2px -2px 5px var(--shadow-light)}
 
 /* Skill proficiency bars */
@@ -131,13 +143,19 @@ details.card>summary:focus-visible{outline:2px solid var(--up);outline-offset:-3
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .bar-fill{transition:none;width:var(--level)}
-  .controls button,details.card>summary::before{transition:none}
+  .icon-btn,details.card>summary::before{transition:none}
 }
 @media (max-width:560px){
   body{padding:1.4rem .9rem 2.2rem}
   h1{font-size:2rem}.hero{padding:1.7rem 1.25rem 1.4rem}
   .card-body{padding-left:1.25rem}
   main section{margin-top:2.75rem}
+  details.card>summary{padding:.9rem 1rem;gap:.5rem;font-size:.95rem}
+  details.card>summary::before{width:1.5rem;height:1.5rem}
+  .tag{font-size:.7rem;padding:.15rem .5rem}
+  .top-controls{top:1rem;right:1rem;gap:.55rem}
+  .icon-btn{width:2.55rem;height:2.55rem}
+  .hero h1,.hero .role{padding-right:6.2rem}
 }
 
 /* Print */
