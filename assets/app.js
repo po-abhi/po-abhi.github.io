@@ -21,3 +21,19 @@
     cards.forEach(function (d, i) { d.open = wasOpen[i]; });
   });
 })();
+
+// Animate skill proficiency bars when their group scrolls into view.
+(function () {
+  var groups = document.querySelectorAll(".skill-group");
+  if (!("IntersectionObserver" in window) ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    groups.forEach(function (g) { g.classList.add("inview"); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add("inview"); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.25 });
+  groups.forEach(function (g) { io.observe(g); });
+})();
