@@ -38,18 +38,20 @@
   });
 })();
 
-// Animate skill proficiency bars when their group scrolls into view.
+// Animate skill proficiency bars when a (default-collapsed) skill group expands.
 (function () {
-  var groups = document.querySelectorAll(".skill-group");
-  if (!("IntersectionObserver" in window) ||
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    groups.forEach(function (g) { g.classList.add("inview"); });
-    return;
-  }
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting) { e.target.classList.add("inview"); io.unobserve(e.target); }
+  var groups = document.querySelectorAll("details.skill-group");
+  groups.forEach(function (g) {
+    g.addEventListener("toggle", function () {
+      if (g.open) {
+        // Next frame so the bars start from 0 and transition to their level.
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () { g.classList.add("inview"); });
+        });
+      } else {
+        g.classList.remove("inview"); // reset so they re-animate next expand
+      }
     });
-  }, { threshold: 0.25 });
-  groups.forEach(function (g) { io.observe(g); });
+    if (g.open) g.classList.add("inview");
+  });
 })();
