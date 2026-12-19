@@ -75,14 +75,6 @@ h3{margin-top:1.2rem;color:var(--anz-deep)}
 li{margin:.35rem 0}
 footer{margin-top:4rem;padding:1.4rem 1.6rem;border-radius:24px;background:var(--surface);box-shadow:var(--raise-sm);color:var(--muted)}
 
-/* Metrics */
-.metrics{list-style:none;display:grid;gap:1rem;padding:0;margin:1.5rem 0 .5rem;
-  grid-template-columns:repeat(auto-fit,minmax(155px,1fr))}
-.metrics li{background:var(--surface);border-radius:20px;box-shadow:var(--raise-sm);padding:1rem 1.1rem;margin:0}
-.metrics strong{display:block;font-size:1.65rem;color:var(--anz)}
-.metrics li:nth-child(even) strong{color:var(--up)}
-.metrics span{font-size:.85rem;color:var(--muted)}
-
 /* Top-right icon buttons — 3D neumorphic */
 .top-controls{
   position:absolute;top:1.35rem;right:1.35rem;z-index:2;
