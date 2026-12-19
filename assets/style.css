@@ -57,15 +57,8 @@ main section{margin-top:3.25rem}
 .section-panel.tint-yellow{background:var(--tint-yellow)}
 .section-panel>:last-child{margin-bottom:0}
 h2{
-  display:flex;align-items:center;gap:.8rem;
-  margin:0 0 1.6rem;padding:1rem 1.35rem;border-radius:20px;
-  background:var(--surface);box-shadow:var(--raise);
+  margin:0 0 1.4rem;padding:0 .4rem;
   color:var(--anz-deep);font-size:1.55rem;letter-spacing:-.01em;
-}
-h2::before{
-  content:"";flex:none;width:12px;height:2rem;border-radius:999px;
-  background:linear-gradient(180deg,var(--up-yellow),var(--up));
-  box-shadow:2px 2px 5px var(--shadow-dark);
 }
 .section-note{color:var(--muted);margin:-.6rem .4rem 1.4rem}
 h3{margin-top:1.2rem;color:var(--anz-deep)}
@@ -169,7 +162,8 @@ details.skill-group{margin:0;border-radius:24px}
     --shadow-dark:transparent;--shadow-light:transparent;--raise:none;--raise-sm:none;--inset:none}
   body{max-width:none;padding:0;font-size:11pt;background:#fff}
   .no-print{display:none!important}
-  .hero,h2,details.card,footer{box-shadow:none;border:1px solid #ccc;border-radius:8px}
+  .hero,details.card,footer{box-shadow:none;border:1px solid #ccc;border-radius:8px}
+  h2{box-shadow:none;border:none}
   .section-panel{background:#fff!important;box-shadow:none;border:1px solid #ddd;border-radius:8px;padding:1rem}
   details.card>summary::before{display:none}
   .bar{border:1px solid #999;box-shadow:none}
