@@ -85,7 +85,7 @@ endobj
 endobj
 13 0 obj
 <<
-/Author (Abhinav Kumar) /CreationDate (D:20261219030256+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261219030256+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Abhinav Kumar) /CreationDate (D:20261223131744+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261223131744+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (unspecified) /Title (Abhinav Kumar \204 Senior Product Owner) /Trapped /False
 >>
 endobj
@@ -96,7 +96,7 @@ endobj
 endobj
 15 0 obj
 <<
-/Length 11236
+/Length 11277
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -352,7 +352,7 @@ q
 1 0 0 1 128 248.5 cm
 q
 .101961 .101961 .101961 rg
-BT 1 0 0 1 0 75.5 Tm /F1 8.5 Tf 10.5 TL (Set the data-product strategy and led the squad that) Tj T* (launched integrated data products warehousing) Tj T* (proliferated data onto the cloud to visualize LGD metrics \227) Tj T* (governed pipelines with quality checks and lineage, LGD) Tj T* (risk-metric model implementation with validation,) Tj T* (monitoring and audit-ready documentation, applied AI) Tj T* (surfacing deteriorating exposures earlier. Reduced) Tj T* (operations effort by 60%.) Tj T* ET
+BT 1 0 0 1 0 75.5 Tm /F1 8.5 Tf 10.5 TL (Set the data-product strategy and led the squad that) Tj T* (launched integrated data products on the cloud to visualize) Tj T* (LGD metrics \227 governed pipelines with quality checks and) Tj T* (lineage, LGD risk-metric model implementation with) Tj T* (validation, monitoring and audit-ready documentation,) Tj T* (applied AI surfacing deteriorating exposures earlier. Saved) Tj T* (the bank a $2 billion overlay; reduced operations effort by) Tj T* (60%.) Tj T* ET
 Q
 Q
 q
@@ -373,7 +373,7 @@ q
 1 0 0 1 128 156.5 cm
 q
 .101961 .101961 .101961 rg
-BT 1 0 0 1 0 75.5 Tm /F1 8.5 Tf 10.5 TL (Owned the vision and roadmap to productionize the) Tj T* (\223Strategy Assist\224 platform generating loan restructure plans) Tj T* (by scanning repayment history, loan terms, market) Tj T* (variables and capital provisions \227 integrated data) Tj T* (products, controlled pipelines, risk/capital metric) Tj T* (implementation with explainable outputs, machine-assisted) Tj T* (plans, humans accountable. Reduced human error by 50%) Tj T* (with standardized, governed results.) Tj T* ET
+BT 1 0 0 1 0 75.5 Tm /F1 8.5 Tf 10.5 TL (Owned the vision and roadmap to productionize the) Tj T* (\223Strategy Assist\224 platform generating loan restructure plans) Tj T* (by scanning repayment history, loan terms, market) Tj T* (variables and capital provisions \227 integrated data) Tj T* (products, controlled pipelines, risk/capital metric) Tj T* (implementation with explainable outputs, machine-assisted) Tj T* (plans, humans accountable. Helped recover $200m from) Tj T* (potential bad debt; reduced human error by 50%.) Tj T* ET
 Q
 Q
 q
@@ -384,17 +384,17 @@ BT 1 0 0 1 0 2 Tm /F1 8.5 Tf 10.5 TL (3) Tj T* ET
 Q
 Q
 q
-1 0 0 1 36 127.5 cm
+1 0 0 1 36 117 cm
 q
 .101961 .101961 .101961 rg
-BT 1 0 0 1 0 12.5 Tm /F1 8.5 Tf 10.5 TL (High Risk Customer) Tj T* (Management) Tj T* ET
+BT 1 0 0 1 0 23 Tm /F1 8.5 Tf 10.5 TL (HRCM \227 High Risk) Tj T* (Customer) Tj T* (Management) Tj T* ET
 Q
 Q
 q
 1 0 0 1 128 75 cm
 q
 .101961 .101961 .101961 rg
-BT 1 0 0 1 0 65 Tm /F1 8.5 Tf 10.5 TL (Led migration to a MERN stack app with 90% improvement) Tj T* (in data quality of customers' risk profiles, directing the) Tj T* (automated aggregation engine and UI using human) Tj T* (centered design \227 integrated customer risk data products,) Tj T* (automated pipelines, high-risk metric implementation fit for) Tj T* (regulatory reporting, governance and audit trails designed) Tj T* (in.) Tj T* ET
+BT 1 0 0 1 0 65 Tm /F1 8.5 Tf 10.5 TL (Led HRCM automation of commercial controlled lending) Tj T* (services at ANZ \227 migration to a MERN stack app,) Tj T* (automated aggregation engine and human-centered UI,) Tj T* (integrated customer risk data products and pipelines,) Tj T* (regulatory-ready high-risk metrics, governance and audit) Tj T* (trails. 60% automation; 90% improvement in risk-profile) Tj T* (data quality.) Tj T* ET
 Q
 Q
 q
@@ -405,17 +405,17 @@ BT 1 0 0 1 0 2 Tm /F1 8.5 Tf 10.5 TL (4) Tj T* ET
 Q
 Q
 q
-1 0 0 1 36 46 cm
+1 0 0 1 36 35.5 cm
 q
 .101961 .101961 .101961 rg
-BT 1 0 0 1 0 12.5 Tm /F1 8.5 Tf 10.5 TL (Commercial loan) Tj T* (origination system) Tj T* ET
+BT 1 0 0 1 0 23 Tm /F1 8.5 Tf 10.5 TL (CreditLens) Tj T* (origination \227 PD) Tj T* (model program) Tj T* ET
 Q
 Q
 q
 1 0 0 1 128 4 cm
 q
 .101961 .101961 .101961 rg
-BT 1 0 0 1 0 54.5 Tm /F1 8.5 Tf 10.5 TL (Directed customization of a COTS product integrating) Tj T* (risk-grade models, simplifying UX using design thinking) Tj T* (within credit-policy guardrails \227 integrated data products) Tj T* (and pipelines into origination, risk-grade model) Tj T* (implementation with explainable grades, automation of) Tj T* (spreading/checks. Reduced credit analyst effort by 50%.) Tj T* ET
+BT 1 0 0 1 0 54.5 Tm /F1 8.5 Tf 10.5 TL (Running a program across Moody's CreditLens origination) Tj T* (for compliance with APRA PD \(probability of default\) model) Tj T* (requirements. Recent project: R model as a service for PD) Tj T* (calculations using Docker / Plumber API; COTS) Tj T* (customization and risk-grade integration within credit-policy) Tj T* (guardrails; reduced credit analyst effort by 50%.) Tj T* ET
 Q
 Q
 q
@@ -711,11 +711,11 @@ xref
 0000192868 00000 n 
 0000193165 00000 n 
 0000193233 00000 n 
-0000204522 00000 n 
+0000204563 00000 n 
 trailer
 <<
 /ID 
-[<51b41255e4bcd57bf6a55eb75a2ceaad><51b41255e4bcd57bf6a55eb75a2ceaad>]
+[<a1e0c2793a85dbaac0ad966fb34c037d><a1e0c2793a85dbaac0ad966fb34c037d>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 13 0 R
@@ -723,5 +723,5 @@ trailer
 /Size 17
 >>
 startxref
-211071
+211112
 %%EOF

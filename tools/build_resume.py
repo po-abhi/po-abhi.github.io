@@ -247,34 +247,34 @@ def page1(c):
     rows = [
         ("1", "Insights on loss given default of commercial loans",
          "Set the data-product strategy and led the squad that launched "
-         "integrated data products warehousing proliferated data onto the "
-         "cloud to visualize LGD metrics \u2014 governed pipelines with "
+         "integrated data products on the cloud to visualize LGD metrics "
+         "\u2014 governed pipelines with "
          "quality checks and lineage, LGD risk-metric model implementation "
          "with validation, monitoring and audit-ready documentation, applied "
-         "AI surfacing deteriorating exposures earlier. Reduced operations "
-         "effort by 60%."),
+         "AI surfacing deteriorating exposures earlier. Saved the bank a "
+         "$2 billion overlay; reduced operations effort by 60%."),
         ("2", "Loan Strategy Generator",
          "Owned the vision and roadmap to productionize the \u201cStrategy "
          "Assist\u201d platform generating loan restructure plans by scanning "
          "repayment history, loan terms, market variables and capital "
          "provisions \u2014 integrated data products, controlled pipelines, "
          "risk/capital metric implementation with explainable outputs, "
-         "machine-assisted plans, humans accountable. Reduced human error "
-         "by 50% with standardized, governed results."),
-        ("3", "High Risk Customer Management",
-         "Led migration to a MERN stack app with 90% improvement in data "
-         "quality of customers' risk profiles, directing the automated "
-         "aggregation engine and UI using human centered design \u2014 "
-         "integrated customer risk data products, automated pipelines, "
-         "high-risk metric implementation fit for regulatory reporting, "
-         "governance and audit trails designed in."),
-        ("4", "Commercial loan origination system",
-         "Directed customization of a COTS product integrating risk-grade "
-         "models, simplifying UX using design thinking within credit-policy "
-         "guardrails \u2014 integrated data products and pipelines into "
-         "origination, risk-grade model implementation with explainable "
-         "grades, automation of spreading/checks. Reduced credit analyst "
-         "effort by 50%."),
+         "machine-assisted plans, humans accountable. Helped recover $200m "
+         "from potential bad debt; reduced human error by 50%."),
+        ("3", "HRCM \u2014 High Risk Customer Management",
+         "Led HRCM automation of commercial controlled lending services at "
+         "ANZ \u2014 migration to a MERN stack app, automated aggregation "
+         "engine and human-centered UI, integrated customer risk data "
+         "products and pipelines, regulatory-ready high-risk metrics, "
+         "governance and audit trails. 60% automation; 90% improvement in "
+         "risk-profile data quality."),
+        ("4", "CreditLens origination \u2014 PD model program",
+         "Running a program across Moody's CreditLens origination for "
+         "compliance with APRA PD (probability of default) model "
+         "requirements. Recent project: R model as a service for PD "
+         "calculations using Docker / Plumber API; COTS customization and "
+         "risk-grade integration within credit-policy guardrails; "
+         "reduced credit analyst effort by 50%."),
     ]
     y = project_table(c, ["Nos", "PROJECT OVERVIEW*", "KEY ACHIEVEMENTS"],
                       rows, [30, 92, RW - 122], y) - 0
