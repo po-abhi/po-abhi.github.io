@@ -18,6 +18,8 @@ working from first idea to production and beyond.
 | 03 | [Agile delivery, testing & DevOps](03-agile-dev-test-devops.md) | How do teams build, test and ship safely at cadence? | Working software in pre-prod, evidence pack |
 | 04 | [Release to production](04-release-to-production.md) | How does change reach production without harming users? | Released change + hypercare + PIR |
 
+The current-state and target-state architecture these playbooks govern is documented in the [solution design](../solution-design.md), including network topology, security perimeter and infrastructure diagrams.
+
 Read them in order for a new initiative; use them individually for a change
 of that type (e.g. adding a Selected Projects section, updating role/title, or refreshing the design system).
 

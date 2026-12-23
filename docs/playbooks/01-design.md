@@ -243,6 +243,7 @@ a worked design decision, recorded as an ADR, with options scored against the ra
 ## 14. References & related artefacts
 
 - [Playbook index, governance model and stage gates](README.md)
+- [Solution design — architecture, network, security perimeter and infrastructure diagrams](../solution-design.md)
 - Project artefacts: Content inventory (every claim on the page and its evidence source); Design tokens / style guide (neumorphism palette, type scale, spacing); Privacy checklist (fields that must never appear publicly); PDF sync record (site ↔ downloadable resume parity check)
 - Technology context: Plain HTML/CSS, GitHub Pages, GA4, Python PDF builder (`tools/build_resume.py`)
 - Release context: continuous publish on merge to `main` via GitHub Pages, with the PDF rebuilt and verified in the same release

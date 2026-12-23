@@ -7,4 +7,4 @@ Edit `index.html` for content, `assets/style.css` for styling.
 
 ## Delivery playbooks
 
-End-to-end delivery playbooks (design, requirements elicitation, agile/DevOps, release to production): [docs/playbooks/README.md](docs/playbooks/README.md)
+End-to-end delivery playbooks (design, requirements elicitation, agile/DevOps, release to production): [docs/playbooks/README.md](docs/playbooks/README.md) · Solution design with architecture, network, security perimeter and infrastructure diagrams: [docs/solution-design.md](docs/solution-design.md)
