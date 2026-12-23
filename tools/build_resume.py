@@ -297,7 +297,8 @@ def page2(c):
 
     y = H - 44
     y = work_products(c, [
-        "Designed a unique Hybrid solution to integrate GCP data warehouse "
+        "Innovative hybrid cloud loan visibility \u2014 designed a unique "
+        "hybrid solution integrating GCP data warehouse "
         "with on prem UI to give 360\u00b0 visibility of loans across the "
         "entire bank while meeting regulatory policies \u2014 integrated loan "
         "data products on governed cloud pipelines with quality controls, "
