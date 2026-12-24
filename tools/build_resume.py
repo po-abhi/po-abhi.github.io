@@ -200,7 +200,10 @@ def page1(c):
         "<b>Product Vision &amp; Strategy</b> \u2013 Own vision, strategy, "
         "roadmap and backlog leadership for lending and data products. "
         "Elicit custom requirements via empathy research, process models, "
-        "data discovery, proof of concepts and rapid prototyping. 360\u00b0 "
+        "data discovery, proof of concepts and rapid prototyping. Plan to "
+        "optimise, eliminate, automate and target applied-AI use cases. "
+        "Build vs buy decisions and commercials \u2013 cost, value, vendor "
+        "terms, total cost of ownership and benefits realisation. 360\u00b0 "
         "stakeholder management with clarity through decision registers, "
         "RACI and dependency management; maintain an ELT dashboard for "
         "executive consumption.",
