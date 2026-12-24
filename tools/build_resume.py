@@ -195,39 +195,33 @@ def page1(c):
 
     # --- right column ---
     y = H - 36
-    y = heading(c, "Key Responsibilities", RX, y) - 4
+    y = heading(c, "What I Do", RX, y) - 4
     bullets = [
-        "<b>Product Management</b> \u2013 Define vision, strategy, portfolio "
-        "prioritisation and squad culture for analytics streams for banking "
-        "products and risk metrics. Run alignment sessions informed by empathy "
-        "research, process models, data discovery &amp; analysis, proof of "
-        "concepts and rapid prototyping. Draft design specs, trace matrix, "
-        "RACI, release plan (project planning and budgeting).",
-        "<b>People &amp; Squad Leadership</b> \u2013 Hire, onboard, coach and "
-        "mentor analysts and product team members; set expectations, hold "
-        "growth and performance conversations, build squad culture with "
-        "shared ownership of outcomes.",
-        "<b>Governance &amp; Applied AI</b> \u2013 Governance built in, not "
-        "bolted on: clear decision rights, data-quality controls, model and "
-        "metric lineage, audit-ready documentation defensible with regulators "
-        "and internal assurance. Apply AI pragmatically \u2014 ML and "
-        "automation to surface risk earlier and sharpen credit decisions, "
-        "humans accountable for judgement and explainability.",
-        "<b>Elicitation</b> \u2013 Groom requirement backlog of "
-        "features/epics/stories by reviewing acceptance criteria (in gherkin "
-        "or connextra), dependencies, estimates, criticality, sequencing, "
-        "validation framework, metadata, data pipeline requisites, DoD.",
-        "<b>Stakeholder Comms</b> \u2013 Insight dashboarding, solution demos, "
-        "elevator pitches and workshops for governance forums, steering "
-        "committees and focus groups. Liaison with managed service providers "
-        "and tool vendors, reviewing SoW, license agreements and feature "
-        "backlogs. Worked with Gartner, Nelson Hall, Forrester and Ovum on "
-        "thought leadership &amp; industry bred innovations.",
+        "<b>Product Vision &amp; Strategy</b> \u2013 Own vision, strategy, "
+        "roadmap and backlog leadership for lending and data products. "
+        "Elicit custom requirements via empathy research, process models, "
+        "data discovery, proof of concepts and rapid prototyping. 360\u00b0 "
+        "stakeholder management with clarity through decision registers, "
+        "RACI and dependency management; maintain an ELT dashboard for "
+        "executive consumption.",
+        "<b>Governance at Scale</b> \u2013 Manage risks and dependencies "
+        "across squads with enterprise alignment on design and development "
+        "patterns. Use SAFe / SAFe-like scaled delivery frameworks to build "
+        "speed in delivery. Build controls for DQIM (data quality and "
+        "integrity management), metadata management and data contracts "
+        "\u2014 governance that enables speed, assurance-ready with "
+        "regulators.",
+        "<b>People &amp; Squad Leadership</b> \u2013 Lead squads end to end, "
+        "treating developer and analyst UX as a product. Define key KPIs "
+        "aligned to the product roadmap, balanced against career "
+        "trajectories. Mentor new people leaders transitioning from "
+        "individual-contributor roles; hire, onboard and coach analysts "
+        "and product team members.",
         "<b>Kaizen</b> \u2013 Iterate continuous improvement by uncovering "
-        "pain points/needs, validating scope, identifying risk mitigation. "
-        "Classify feedback into functional, technical and operational buckets "
-        "to find themes/patterns and map them to enhancements. Partner with "
-        "Execs/Business SMEs/Operations to build a \u201cfeedback-log\u201d.",
+        "pain points, classifying feedback into functional, technical and "
+        "operational themes, and partnering with execs, SMEs and operations "
+        "to build a living feedback log \u2014 improvement loops that turn "
+        "themes into funded change.",
     ]
     for b in bullets:
         y = bullet(c, b, RX, y, RW)
@@ -306,9 +300,9 @@ def page2(c):
         "Created a reusable customer movement app with oversight features "
         "while meeting all milestones for a regulatory project to report on "
         "high risk customers.",
-        "Slashed project timelines by 4 months by replacing API based "
-        "platforms with DB based products, allowing quicker data loop / "
-        "feedback.",
+        "Replaced API based platforms with DB based products, allowing "
+        "quicker data loop / feedback \u2014 an innovative hybrid approach "
+        "to 360\u00b0 loan visibility within regulatory policies.",
     ], y) - 26
     c.setFillColor(INK)
     c.setFont(SANSB, 10.5)

@@ -85,7 +85,7 @@ endobj
 endobj
 13 0 obj
 <<
-/Author (Abhinav Kumar) /CreationDate (D:20261223131812+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261223131812+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Abhinav Kumar) /CreationDate (D:20261224041432+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261224041432+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (unspecified) /Title (Abhinav Kumar \204 Senior Product Owner) /Trapped /False
 >>
 endobj
@@ -96,7 +96,7 @@ endobj
 endobj
 15 0 obj
 <<
-/Length 11277
+/Length 10266
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -234,78 +234,60 @@ n 22 20.88976 148 5 re f*
 n 22 20.88976 71.04 5 re f*
 .101961 .101961 .101961 rg
 BT /F2 17 Tf 20.4 TL ET
-BT 1 0 0 1 214 788.8898 Tm (Key Responsibilities) Tj T* ET
+BT 1 0 0 1 214 788.8898 Tm (What I Do) Tj T* ET
 .101961 .101961 .101961 rg
 BT /F1 9 Tf 10.8 TL ET
 BT 1 0 0 1 216 767.3898 Tm (\177) Tj T* ET
 q
 1 0 0 1 228 720.8898 cm
 q
-BT 1 0 0 1 0 47.2 Tm -0.102441 Tw 11.2 TL /F3 8.8 Tf .101961 .101961 .101961 rg (Product Management) Tj /F1 8.8 Tf ( \226 Define vision, strategy, portfolio prioritisation and squad culture) Tj T* 0 Tw (for analytics streams for banking products and risk metrics. Run alignment sessions) Tj T* (informed by empathy research, process models, data discovery & analysis, proof of) Tj T* (concepts and rapid prototyping. Draft design specs, trace matrix, RACI, release plan) Tj T* (\(project planning and budgeting\).) Tj T* ET
+BT 1 0 0 1 0 47.2 Tm 11.2 TL /F3 8.8 Tf .101961 .101961 .101961 rg (Product Vision & Strategy) Tj /F1 8.8 Tf ( \226 Own vision, strategy, roadmap and backlog leadership for) Tj T* (lending and data products. Elicit custom requirements via empathy research, process) Tj T* (models, data discovery, proof of concepts and rapid prototyping. 360\260 stakeholder) Tj T* (management with clarity through decision registers, RACI and dependency) Tj T* (management; maintain an ELT dashboard for executive consumption.) Tj T* ET
 Q
 Q
 .101961 .101961 .101961 rg
 BT /F1 9 Tf 10.8 TL ET
 BT 1 0 0 1 216 708.3898 Tm (\177) Tj T* ET
 q
-1 0 0 1 228 684.2898 cm
+1 0 0 1 228 661.8898 cm
 q
-BT 1 0 0 1 0 24.8 Tm 11.2 TL /F3 8.8 Tf .101961 .101961 .101961 rg (People & Squad Leadership) Tj /F1 8.8 Tf ( \226 Hire, onboard, coach and mentor analysts and product) Tj T* (team members; set expectations, hold growth and performance conversations, build) Tj T* (squad culture with shared ownership of outcomes.) Tj T* ET
+BT 1 0 0 1 0 47.2 Tm 11.2 TL /F3 8.8 Tf .101961 .101961 .101961 rg (Governance at Scale) Tj /F1 8.8 Tf ( \226 Manage risks and dependencies across squads with enterprise) Tj T* (alignment on design and development patterns. Use SAFe / SAFe-like scaled delivery) Tj T* (frameworks to build speed in delivery. Build controls for DQIM \(data quality and integrity) Tj T* (management\), metadata management and data contracts \227 governance that enables) Tj T* (speed, assurance-ready with regulators.) Tj T* ET
 Q
 Q
 .101961 .101961 .101961 rg
 BT /F1 9 Tf 10.8 TL ET
-BT 1 0 0 1 216 671.7898 Tm (\177) Tj T* ET
+BT 1 0 0 1 216 649.3898 Tm (\177) Tj T* ET
 q
-1 0 0 1 228 625.2898 cm
+1 0 0 1 228 614.0898 cm
 q
-BT 1 0 0 1 0 47.2 Tm 11.2 TL /F3 8.8 Tf .101961 .101961 .101961 rg (Governance & Applied AI) Tj /F1 8.8 Tf ( \226 Governance built in, not bolted on: clear decision rights,) Tj T* (data-quality controls, model and metric lineage, audit-ready documentation defensible) Tj T* (with regulators and internal assurance. Apply AI pragmatically \227 ML and automation to) Tj T* (surface risk earlier and sharpen credit decisions, humans accountable for judgement) Tj T* (and explainability.) Tj T* ET
+BT 1 0 0 1 0 36 Tm -0.007724 Tw 11.2 TL /F3 8.8 Tf .101961 .101961 .101961 rg (People & Squad Leadership) Tj /F1 8.8 Tf ( \226 Lead squads end to end, treating developer and analyst) Tj T* 0 Tw (UX as a product. Define key KPIs aligned to the product roadmap, balanced against) Tj T* (career trajectories. Mentor new people leaders transitioning from individual-contributor) Tj T* (roles; hire, onboard and coach analysts and product team members.) Tj T* ET
 Q
 Q
 .101961 .101961 .101961 rg
 BT /F1 9 Tf 10.8 TL ET
-BT 1 0 0 1 216 612.7898 Tm (\177) Tj T* ET
+BT 1 0 0 1 216 601.5898 Tm (\177) Tj T* ET
 q
-1 0 0 1 228 588.6898 cm
+1 0 0 1 228 566.2898 cm
 q
-BT 1 0 0 1 0 24.8 Tm 11.2 TL /F3 8.8 Tf .101961 .101961 .101961 rg (Elicitation) Tj /F1 8.8 Tf ( \226 Groom requirement backlog of features/epics/stories by reviewing) Tj T* (acceptance criteria \(in gherkin or connextra\), dependencies, estimates, criticality,) Tj T* (sequencing, validation framework, metadata, data pipeline requisites, DoD.) Tj T* ET
-Q
-Q
-.101961 .101961 .101961 rg
-BT /F1 9 Tf 10.8 TL ET
-BT 1 0 0 1 216 576.1898 Tm (\177) Tj T* ET
-q
-1 0 0 1 228 529.6898 cm
-q
-BT 1 0 0 1 0 47.2 Tm 11.2 TL /F3 8.8 Tf .101961 .101961 .101961 rg (Stakeholder Comms) Tj /F1 8.8 Tf ( \226 Insight dashboarding, solution demos, elevator pitches and) Tj T* (workshops for governance forums, steering committees and focus groups. Liaison with) Tj T* (managed service providers and tool vendors, reviewing SoW, license agreements and) Tj T* (feature backlogs. Worked with Gartner, Nelson Hall, Forrester and Ovum on thought) Tj T* (leadership & industry bred innovations.) Tj T* ET
-Q
-Q
-.101961 .101961 .101961 rg
-BT /F1 9 Tf 10.8 TL ET
-BT 1 0 0 1 216 517.1898 Tm (\177) Tj T* ET
-q
-1 0 0 1 228 481.8898 cm
-q
-BT 1 0 0 1 0 36 Tm 11.2 TL /F3 8.8 Tf .101961 .101961 .101961 rg (Kaizen) Tj /F1 8.8 Tf ( \226 Iterate continuous improvement by uncovering pain points/needs, validating) Tj T* (scope, identifying risk mitigation. Classify feedback into functional, technical and) Tj T* (operational buckets to find themes/patterns and map them to enhancements. Partner) Tj T* (with Execs/Business SMEs/Operations to build a \223feedback-log\224.) Tj T* ET
+BT 1 0 0 1 0 36 Tm 11.2 TL /F3 8.8 Tf .101961 .101961 .101961 rg (Kaizen) Tj /F1 8.8 Tf ( \226 Iterate continuous improvement by uncovering pain points, classifying) Tj T* (feedback into functional, technical and operational themes, and partnering with execs,) Tj T* (SMEs and operations to build a living feedback log \227 improvement loops that turn) Tj T* (themes into funded change.) Tj T* ET
 Q
 Q
 .101961 .101961 .101961 rg
 BT /F2 17 Tf 20.4 TL ET
-BT 1 0 0 1 214 455.8898 Tm (Employment History) Tj T* ET
+BT 1 0 0 1 214 540.2898 Tm (Employment History) Tj T* ET
 .101961 .101961 .101961 rg
 BT /F3 10.5 Tf 12.6 TL ET
-BT 1 0 0 1 214 435.3898 Tm (Senior Product Owner at ANZ Bank, Melbourne) Tj T* ET
+BT 1 0 0 1 214 519.7898 Tm (Senior Product Owner at ANZ Bank, Melbourne) Tj T* ET
 BT /F3 8.6 Tf 10.32 TL ET
-BT 1 0 0 1 214 422.3898 Tm (2016 \227 PRESENT) Tj T* ET
+BT 1 0 0 1 214 506.7898 Tm (2016 \227 PRESENT) Tj T* ET
 q
-1 0 0 1 214 380.7898 cm
+1 0 0 1 214 465.1898 cm
 q
 .101961 .101961 .101961 rg
 BT 1 0 0 1 0 24.9 Tm /F1 8.7 Tf 11.2 TL (Product and people leadership across commercial lending, credit risk and data platforms \227) Tj T* (owning analytics streams for banking products and risk metrics, with governance built in and) Tj T* (applied AI used pragmatically.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 214 6.289764 cm
+1 0 0 1 214 90.68976 cm
 q
 .031373 .298039 .254902 rg
 n 0 366.5 357.2756 -30 re f*
@@ -441,7 +423,7 @@ endstream
 endobj
 16 0 obj
 <<
-/Length 6549
+/Length 6602
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -496,7 +478,7 @@ Q
 Q
 .031373 .298039 .254902 RG
 .7 w
-n 214 665.0898 357.2756 132.8 re S
+n 214 653.8898 357.2756 144 re S
 .101961 .101961 .101961 rg
 BT /F3 9.3 Tf 11.16 TL ET
 BT 1 0 0 1 222 785.8898 Tm (My work products -) Tj T* ET
@@ -521,19 +503,19 @@ Q
 BT /F1 9 Tf 10.8 TL ET
 BT 1 0 0 1 228 687.4898 Tm (-) Tj T* ET
 q
-1 0 0 1 240 674.0898 cm
+1 0 0 1 240 662.8898 cm
 q
 .101961 .101961 .101961 rg
-BT 1 0 0 1 0 13.7 Tm /F1 8.7 Tf 11.2 TL (Slashed project timelines by 4 months by replacing API based platforms with DB) Tj T* (based products, allowing quicker data loop / feedback.) Tj T* ET
+BT 1 0 0 1 0 24.9 Tm /F1 8.7 Tf 11.2 TL (Replaced API based platforms with DB based products, allowing quicker data loop /) Tj T* (feedback \227 an innovative hybrid approach to 360\260 loan visibility within regulatory) Tj T* (policies.) Tj T* ET
 Q
 Q
 .101961 .101961 .101961 rg
 BT /F3 10.5 Tf 12.6 TL ET
-BT 1 0 0 1 214 628.5898 Tm (Senior Consultant at Wipro Digital, Multiple Geos) Tj T* ET
+BT 1 0 0 1 214 617.3898 Tm (Senior Consultant at Wipro Digital, Multiple Geos) Tj T* ET
 BT /F3 8.6 Tf 10.32 TL ET
-BT 1 0 0 1 214 615.5898 Tm (2013 \227 2016) Tj T* ET
+BT 1 0 0 1 214 604.3898 Tm (2013 \227 2016) Tj T* ET
 q
-1 0 0 1 214 408.5898 cm
+1 0 0 1 214 397.3898 cm
 q
 .031373 .298039 .254902 rg
 n 0 193 357.2756 -30 re f*
@@ -643,48 +625,48 @@ Q
 Q
 .031373 .298039 .254902 RG
 .7 w
-n 214 283.9898 357.2756 124.6 re S
+n 214 272.7898 357.2756 124.6 re S
 .101961 .101961 .101961 rg
 BT /F3 9.3 Tf 11.16 TL ET
-BT 1 0 0 1 222 396.5898 Tm (My work products -) Tj T* ET
+BT 1 0 0 1 222 385.3898 Tm (My work products -) Tj T* ET
 BT /F1 9 Tf 10.8 TL ET
-BT 1 0 0 1 228 382.5898 Tm (-) Tj T* ET
+BT 1 0 0 1 228 371.3898 Tm (-) Tj T* ET
 q
-1 0 0 1 240 369.1898 cm
+1 0 0 1 240 357.9898 cm
 q
 .101961 .101961 .101961 rg
 BT 1 0 0 1 0 13.7 Tm /F1 8.7 Tf 11.2 TL (Rolled out an Accessibility Assurance Framework to have an inclusive/compatible) Tj T* (UX for digital apps.) Tj T* ET
 Q
 Q
 BT /F1 9 Tf 10.8 TL ET
-BT 1 0 0 1 228 357.1898 Tm (-) Tj T* ET
+BT 1 0 0 1 228 345.9898 Tm (-) Tj T* ET
 q
-1 0 0 1 240 343.7898 cm
+1 0 0 1 240 332.5898 cm
 q
 .101961 .101961 .101961 rg
 BT 1 0 0 1 0 13.7 Tm /F1 8.7 Tf 11.2 TL (Published a behavior driven use case library \( BDD\) for translating user journeys to) Tj T* (user stories for dev test ship mvp bau cycle.) Tj T* ET
 Q
 Q
 BT /F1 9 Tf 10.8 TL ET
-BT 1 0 0 1 228 331.7898 Tm (-) Tj T* ET
+BT 1 0 0 1 228 320.5898 Tm (-) Tj T* ET
 q
-1 0 0 1 240 318.3898 cm
+1 0 0 1 240 307.1898 cm
 q
 .101961 .101961 .101961 rg
 BT 1 0 0 1 0 13.7 Tm /F1 8.7 Tf 11.2 TL (Integration specialist role development. Established a skillset with its own focus,) Tj T* (courseware and a 3 leveled exam.) Tj T* ET
 Q
 Q
 BT /F1 9 Tf 10.8 TL ET
-BT 1 0 0 1 228 306.3898 Tm (-) Tj T* ET
+BT 1 0 0 1 228 295.1898 Tm (-) Tj T* ET
 q
-1 0 0 1 240 292.9898 cm
+1 0 0 1 240 281.7898 cm
 q
 .101961 .101961 .101961 rg
 BT 1 0 0 1 0 13.7 Tm /F1 8.7 Tf 11.2 TL (Built CoE mentality in federated agile squads similar to \223ING\224 or \223Up\224 bank's way of) Tj T* (working, coaching teams into it.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 214 235.9898 cm
+1 0 0 1 214 224.7898 cm
 q
 .031373 .298039 .254902 rg
 BT 1 0 0 1 0 16.7 Tm /F1 9.3 Tf 13 TL (*Would gladly detail more about these projects or projects not mentioned here within) Tj T* (my current NDA confines.) Tj T* ET
@@ -711,11 +693,11 @@ xref
 0000192868 00000 n 
 0000193165 00000 n 
 0000193233 00000 n 
-0000204563 00000 n 
+0000203552 00000 n 
 trailer
 <<
 /ID 
-[<ac550603df49b24e69a1dea730a2d715><ac550603df49b24e69a1dea730a2d715>]
+[<abd0ee4c73b8394698f05ba857a301ea><abd0ee4c73b8394698f05ba857a301ea>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 13 0 R
@@ -723,5 +705,5 @@ trailer
 /Size 17
 >>
 startxref
-211164
+210206
 %%EOF
