@@ -4,7 +4,7 @@
 Recreates the format of the originally uploaded resume (Abhi_resume_2023.pdf:
 A4, dark-teal left sidebar with circular photo, serif headings, project
 tables) with content synced to the resume site. The Skills section content
-is kept exactly as uploaded. No mobile number (kept off, as on the site).
+is as uploaded, plus the AI skillset added at his direction. No mobile number (kept off, as on the site).
 
 The PDF is generated ASCII-safe (standard fonts, uncompressed content
 streams, ASCII85 image stream) so it can be pushed through the GitHub
@@ -175,7 +175,7 @@ def page1(c):
                 "strategy, roadmaps and business outcomes, and leading the "
                 "squads and analysts who deliver them.", SIDE, SX, y, SW) - 20
 
-    # --- Skills: content kept exactly as uploaded; do not edit. ---
+    # --- Skills: as uploaded, plus AI skillset added 24 Dec 2026 at his direction. ---
     y = side_heading(c, "Skills", y)
     skills = [
         ("Agility Tools ( JIRA,Confluence, X-Ray, Zephyr)", 0.78),
@@ -184,6 +184,8 @@ def page1(c):
          "Figma , Draw.io, Signavio, visio)", 0.72),
         ("Analysis (BigQ,SQL,PostgreSQL,Elastic,Postman)", 0.55),
         ("Visuals (Tableau,TOSCA,Selenium)", 0.48),
+        ("AI &amp; Agentic Systems (GenAI, LLMs, Agentic AI, "
+         "Agent Harness, Knowledge Graphs)", 0.50),
     ]
     for label, frac in skills:
         y = para(c, label, SIDE, SX, y, SW) - 5
@@ -191,7 +193,7 @@ def page1(c):
         c.rect(SX, y - 5, SW, 5, stroke=0, fill=1)
         c.setFillColor(white)
         c.rect(SX, y - 5, SW * frac, 5, stroke=0, fill=1)
-        y -= 5 + 17
+        y -= 5 + 6
 
     # --- right column ---
     y = H - 36
@@ -324,7 +326,7 @@ def page2(c):
          "devices, with an Accessibility Assurance Framework \u2014 governance "
          "and assurance built into delivery."),
         ("2", "API as a service for CS app",
-         "Lloyds Banking Group, London",
+         "Lloyds Bank, London",
          "Shaped the API-as-a-service strategy and delivered a micro "
          "services oriented platform to expose features to a customer "
          "support app used by bankers \u2014 governed APIs and integrated data "

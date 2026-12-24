@@ -85,7 +85,7 @@ endobj
 endobj
 13 0 obj
 <<
-/Author (Abhinav Kumar) /CreationDate (D:20261224042018+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261224042018+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Abhinav Kumar) /CreationDate (D:20261224044036+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261224044036+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (unspecified) /Title (Abhinav Kumar \204 Senior Product Owner) /Trapped /False
 >>
 endobj
@@ -96,7 +96,7 @@ endobj
 endobj
 15 0 obj
 <<
-/Length 10560
+/Length 10834
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -190,48 +190,58 @@ n 22 245.8898 148 5 re f*
 1 1 1 rg
 n 22 245.8898 115.44 5 re f*
 q
-1 0 0 1 22 202.8898 cm
+1 0 0 1 22 213.8898 cm
 q
 1 1 1 rg
 BT 1 0 0 1 0 16.7 Tm /F1 9.3 Tf 13 TL (Microsoft Office \(Word, Excel, Ppt,) Tj T* (Sharepoint\)) Tj T* ET
 Q
 Q
 .239216 .478431 .431373 rg
-n 22 192.8898 148 5 re f*
+n 22 203.8898 148 5 re f*
 1 1 1 rg
-n 22 192.8898 91.76 5 re f*
+n 22 203.8898 91.76 5 re f*
 q
-1 0 0 1 22 136.8898 cm
+1 0 0 1 22 158.8898 cm
 q
 BT 1 0 0 1 0 29.7 Tm 13 TL /F1 9.3 Tf 1 1 1 rg (Mock-ups & Process \( Axure ,) Tj T* (whiteboard, Google drawings,) Tj T* (Figma , Draw.io, Signavio, visio\)) Tj T* ET
 Q
 Q
 .239216 .478431 .431373 rg
-n 22 126.8898 148 5 re f*
+n 22 148.8898 148 5 re f*
 1 1 1 rg
-n 22 126.8898 106.56 5 re f*
+n 22 148.8898 106.56 5 re f*
 q
-1 0 0 1 22 83.88976 cm
+1 0 0 1 22 116.8898 cm
 q
 1 1 1 rg
 BT 1 0 0 1 0 16.7 Tm /F1 9.3 Tf 13 TL (Analysis \(BigQ,SQL,PostgreSQL,El) Tj T* (astic,Postman\)) Tj T* ET
 Q
 Q
 .239216 .478431 .431373 rg
-n 22 73.88976 148 5 re f*
+n 22 106.8898 148 5 re f*
 1 1 1 rg
-n 22 73.88976 81.4 5 re f*
+n 22 106.8898 81.4 5 re f*
 q
-1 0 0 1 22 30.88976 cm
+1 0 0 1 22 74.88976 cm
 q
 1 1 1 rg
 BT 1 0 0 1 0 16.7 Tm /F1 9.3 Tf 13 TL (Visuals) Tj T* (\(Tableau,TOSCA,Selenium\)) Tj T* ET
 Q
 Q
 .239216 .478431 .431373 rg
-n 22 20.88976 148 5 re f*
+n 22 64.88976 148 5 re f*
 1 1 1 rg
-n 22 20.88976 71.04 5 re f*
+n 22 64.88976 71.04 5 re f*
+q
+1 0 0 1 22 19.88976 cm
+q
+BT 1 0 0 1 0 29.7 Tm 13 TL /F1 9.3 Tf 1 1 1 rg (AI & Agentic Systems \(GenAI,) Tj T* (LLMs, Agentic AI, Agent Harness,) Tj T* (Knowledge Graphs\)) Tj T* ET
+Q
+Q
+.239216 .478431 .431373 rg
+n 22 9.889764 148 5 re f*
+1 1 1 rg
+n 22 9.889764 74 5 re f*
 .101961 .101961 .101961 rg
 BT /F2 17 Tf 20.4 TL ET
 BT 1 0 0 1 214 788.8898 Tm (What I Do) Tj T* ET
@@ -423,7 +433,7 @@ endstream
 endobj
 16 0 obj
 <<
-/Length 6602
+/Length 6593
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -596,7 +606,7 @@ q
 1 0 0 1 128 56.5 cm
 q
 .101961 .101961 .101961 rg
-BT 1 0 0 1 0 12.5 Tm /F1 8.5 Tf 10.5 TL (Lloyds Banking) Tj T* (Group, London) Tj T* ET
+BT 1 0 0 1 0 12.5 Tm /F1 8.5 Tf 10.5 TL (Lloyds Bank,) Tj T* (London) Tj T* ET
 Q
 Q
 q
@@ -693,11 +703,11 @@ xref
 0000192868 00000 n 
 0000193165 00000 n 
 0000193233 00000 n 
-0000203846 00000 n 
+0000204120 00000 n 
 trailer
 <<
 /ID 
-[<90339d7e6dcd071d0edd50f9e276c4f3><90339d7e6dcd071d0edd50f9e276c4f3>]
+[<65ab789da006dec21d15aeeecc267096><65ab789da006dec21d15aeeecc267096>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 13 0 R
@@ -705,5 +715,5 @@ trailer
 /Size 17
 >>
 startxref
-210500
+210765
 %%EOF
