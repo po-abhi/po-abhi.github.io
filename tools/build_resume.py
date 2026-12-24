@@ -170,7 +170,7 @@ def page1(c):
                  SIDE, SX, y, SW) - 3
     y -= 17
     y = side_heading(c, "Experience", y)
-    y = para(c, "Senior product leader with 10+ years setting product direction "
+    y = para(c, "Senior product leader with 13+ years setting product direction "
                 "across banking in Australia, Canada and the UK \u2014 owning "
                 "strategy, roadmaps and business outcomes, and leading the "
                 "squads and analysts who deliver them.", SIDE, SX, y, SW) - 20
