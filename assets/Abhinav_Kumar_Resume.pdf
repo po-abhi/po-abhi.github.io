@@ -85,7 +85,7 @@ endobj
 endobj
 13 0 obj
 <<
-/Author (Abhinav Kumar) /CreationDate (D:20261224041906+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261224041906+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Abhinav Kumar) /CreationDate (D:20261224042018+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261224042018+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (unspecified) /Title (Abhinav Kumar \204 Senior Product Owner) /Trapped /False
 >>
 endobj
@@ -96,7 +96,7 @@ endobj
 endobj
 15 0 obj
 <<
-/Length 10474
+/Length 10560
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -257,37 +257,37 @@ Q
 BT /F1 9 Tf 10.8 TL ET
 BT 1 0 0 1 216 626.9898 Tm (\177) Tj T* ET
 q
-1 0 0 1 228 591.6898 cm
+1 0 0 1 228 580.4898 cm
 q
-BT 1 0 0 1 0 36 Tm -0.007724 Tw 11.2 TL /F3 8.8 Tf .101961 .101961 .101961 rg (People & Squad Leadership) Tj /F1 8.8 Tf ( \226 Lead squads end to end, treating developer and analyst) Tj T* 0 Tw (UX as a product. Define key KPIs aligned to the product roadmap, balanced against) Tj T* (career trajectories. Mentor new people leaders transitioning from individual-contributor) Tj T* (roles; hire, onboard and coach analysts and product team members.) Tj T* ET
+BT 1 0 0 1 0 47.2 Tm -0.007724 Tw 11.2 TL /F3 8.8 Tf .101961 .101961 .101961 rg (People & Squad Leadership) Tj /F1 8.8 Tf ( \226 Lead squads end to end, treating developer and analyst) Tj T* 0 Tw (UX as a product. Build squad structure and skillset mix; define roles and hire to fill gaps.) Tj T* (Define key KPIs aligned to the product roadmap, balanced against career trajectories.) Tj T* (Mentor new people leaders transitioning from individual-contributor roles; hire, onboard) Tj T* (and coach analysts and product team members.) Tj T* ET
 Q
 Q
 .101961 .101961 .101961 rg
 BT /F1 9 Tf 10.8 TL ET
-BT 1 0 0 1 216 579.1898 Tm (\177) Tj T* ET
+BT 1 0 0 1 216 567.9898 Tm (\177) Tj T* ET
 q
-1 0 0 1 228 543.8898 cm
+1 0 0 1 228 532.6898 cm
 q
 BT 1 0 0 1 0 36 Tm 11.2 TL /F3 8.8 Tf .101961 .101961 .101961 rg (Kaizen) Tj /F1 8.8 Tf ( \226 Iterate continuous improvement by uncovering pain points, classifying) Tj T* (feedback into functional, technical and operational themes, and partnering with execs,) Tj T* (SMEs and operations to build a living feedback log \227 improvement loops that turn) Tj T* (themes into funded change.) Tj T* ET
 Q
 Q
 .101961 .101961 .101961 rg
 BT /F2 17 Tf 20.4 TL ET
-BT 1 0 0 1 214 517.8898 Tm (Employment History) Tj T* ET
+BT 1 0 0 1 214 506.6898 Tm (Employment History) Tj T* ET
 .101961 .101961 .101961 rg
 BT /F3 10.5 Tf 12.6 TL ET
-BT 1 0 0 1 214 497.3898 Tm (Senior Product Owner at ANZ Bank, Melbourne) Tj T* ET
+BT 1 0 0 1 214 486.1898 Tm (Senior Product Owner at ANZ Bank, Melbourne) Tj T* ET
 BT /F3 8.6 Tf 10.32 TL ET
-BT 1 0 0 1 214 484.3898 Tm (2016 \227 PRESENT) Tj T* ET
+BT 1 0 0 1 214 473.1898 Tm (2016 \227 PRESENT) Tj T* ET
 q
-1 0 0 1 214 442.7898 cm
+1 0 0 1 214 431.5898 cm
 q
 .101961 .101961 .101961 rg
 BT 1 0 0 1 0 24.9 Tm /F1 8.7 Tf 11.2 TL (Product and people leadership across commercial lending, credit risk and data platforms \227) Tj T* (owning analytics streams for banking products and risk metrics, with governance built in and) Tj T* (applied AI used pragmatically.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 214 68.28976 cm
+1 0 0 1 214 57.08976 cm
 q
 .031373 .298039 .254902 rg
 n 0 366.5 357.2756 -30 re f*
@@ -693,11 +693,11 @@ xref
 0000192868 00000 n 
 0000193165 00000 n 
 0000193233 00000 n 
-0000203760 00000 n 
+0000203846 00000 n 
 trailer
 <<
 /ID 
-[<d7e852963110047dd9bb83500834dbe0><d7e852963110047dd9bb83500834dbe0>]
+[<90339d7e6dcd071d0edd50f9e276c4f3><90339d7e6dcd071d0edd50f9e276c4f3>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 13 0 R
@@ -705,5 +705,5 @@ trailer
 /Size 17
 >>
 startxref
-210414
+210500
 %%EOF

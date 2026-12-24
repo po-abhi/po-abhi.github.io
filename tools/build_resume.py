@@ -215,7 +215,9 @@ def page1(c):
         "\u2014 governance that enables speed, assurance-ready with "
         "regulators.",
         "<b>People &amp; Squad Leadership</b> \u2013 Lead squads end to end, "
-        "treating developer and analyst UX as a product. Define key KPIs "
+        "treating developer and analyst UX as a product. Build squad "
+        "structure and skillset mix; define roles and hire to fill gaps. "
+        "Define key KPIs "
         "aligned to the product roadmap, balanced against career "
         "trajectories. Mentor new people leaders transitioning from "
         "individual-contributor roles; hire, onboard and coach analysts "
